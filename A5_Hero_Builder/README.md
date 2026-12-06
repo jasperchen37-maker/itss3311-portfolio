@@ -1,8 +1,11 @@
 This is a project I did for ITSS 3311 course
-I created a python program to:
-* Use function to complete repeatable tasks, with function taking default parameter values
-* Access file in read-only mode
-* Use random number generator to simulate "rolling a dice"
+I created a python program to simulate a game 
+which the player can accumulate points, roll random damage
+and level up as points exceed the threshold
+To play, run the python file in Visual Studio Code
+Enter your name, role, and current level when prompted
+For some questions you may choose to accept the default value
+or enter your own.  Game repeats until you type "Q" to exit
 
 How do loyalty programs decide when a customer moves up a tier?
 
