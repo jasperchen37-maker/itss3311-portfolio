@@ -1,7 +1,8 @@
 This is my final project for ITSS 3311
-* Used nested dictionary data structure to map out possible paths based on user input
-* Implemented complex control flow, including backtracking and starting over
-* Used list operation as such pop() to support backtracking
+You will help select the destination of your summer 2027 vacation
+You will answer a series of questions which narrows down the
+candidate list.  You can select 0 to go back one level, or select 9 to start over
+In the end you will have selected one destination for your trip.
 
 What is a state machine, and where do you see one in everyday software?
 
