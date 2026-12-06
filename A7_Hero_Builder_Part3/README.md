@@ -1,7 +1,10 @@
-In this project I built on top of the previous one but added the following:
-* Enhanced file operation by adding write access in addition to read
-* Protected program and functions from user input error by adding exception handling and assertion
-* Enhanced game simulation by simulating multiple rounds based on user input
+In this project I built on top of the previous Hero Builder game
+Run this python file in Visual Studio Code
+It will prompt for your name and check your answer consists only
+letters and spaces.  It will ask for current level and rounds you
+play and make sure these are valid numbers.  Once entered, it will
+run simulation of specified rounds using random number generator.
+
 
 When should code raise an exception, and when should it use an assertion?
 
